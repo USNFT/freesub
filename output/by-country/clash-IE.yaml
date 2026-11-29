@@ -11,17 +11,65 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: i7Tu4lelgmoMDEVd
   udp: true
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  type: vless
+  server: 83.141.91.113
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI
+    short-id: 388b930d
+  servername: addons.mozilla.org
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+  type: vless
+  server: 83.141.91.114
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
+    short-id: 1ef51449
+  servername: addons.mozilla.org
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  type: vless
+  server: 83.141.74.58
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
+    short-id: c4e18b88
+  servername: addons.mozilla.org
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
 rules:
 - MATCH,PROXIES

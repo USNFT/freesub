@@ -11,17 +11,49 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
+  type: vless
+  server: 91.184.240.90
+  port: 2066
+  uuid: 4d864da6-29ee-44db-a1d2-5ec252a08f06
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: iVrklPFWx_2-ScfkgDOJ-02mrSqzPYqSoN8nQri1DD0
+    short-id: 1b2a3f
+  servername: google.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
+  type: vless
+  server: 13.51.167.89
+  port: 443
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4
+    short-id: 7c4e91ab
+  servername: www.samsung.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 02 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 02 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 03 - xiaohe
 rules:
 - MATCH,PROXIES
