@@ -18,33 +18,17 @@ proxies:
   servername: static.lormit.digital
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vless
-  server: static.lormit.digital
-  port: 443
-  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-    short-id: 9f07e56cfce2b9a3
-  servername: static.lormit.digital
-  client-fingerprint: ''
-  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
 rules:
 - MATCH,PROXIES
