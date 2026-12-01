@@ -20,16 +20,18 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
   type: vless
-  server: 38.180.206.44
-  port: 48982
-  uuid: a80acd3a-3df5-40b5-a54a-29bb18056115
+  server: 95.57.50.157
+  port: 443
+  uuid: 63d90679-8c8d-4e13-9687-c544127b7db3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: A1ygNS8bIvKp7ZlUnjjHX_Z2AS_e4suvSs_IkWICvGE
-  servername: cdn3-88.yahoo.com
-  client-fingerprint: chrome
+    public-key: _KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0
+    short-id: ae64c9b46bff174a
+  servername: kz1.sky-vault.top
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select

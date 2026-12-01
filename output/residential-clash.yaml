@@ -16,19 +16,46 @@ proxies:
     public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
     short-id: e6052385636f0700
   servername: www.bing.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  type: hysteria2
+  server: 01262b42-tpneo0-tpf7z8-yjq0.hk3.hyhuawei.com
+  port: 443
+  password: 25b2699a-e18e-11ec-8e69-f23c91cfbbc9
+  udp: true
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  type: hysteria2
+  server: 9f9c0aac-tpneo0-txfm0f-1qxa1.nw4.hyhuawei.com
+  port: 443
+  password: f609abb4-ed17-11ee-9fa2-f23c9164ca5d
+  udp: true
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  type: hysteria2
+  server: quick.634570.xyz
+  port: 34567
+  password: alvin9999.com
+  udp: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

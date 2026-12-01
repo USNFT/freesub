@@ -6,29 +6,53 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vless
-  server: 185.141.34.93
-  port: 443
-  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
+  server: tr1.pedramhost.ir
+  port: 57367
+  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-    short-id: 9f07e56cfce2b9a3
-  servername: static.lormit.digital
-  client-fingerprint: chrome
+    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
+    short-id: 9fddc2f52909d4d3
+  servername: play.google.com
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  type: vless
+  server: 206.1.103.253
+  port: 2087
+  uuid: 55ed484a-734b-4b76-b7ae-c7d95683bad3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: _WRPtP31nSHz3D0IxG4jLU7u5VYelFysm6Sg5RxAPBg
+    short-id: 8fb07ccb02
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES
