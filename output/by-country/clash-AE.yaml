@@ -6,14 +6,14 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaohe
   type: ss
-  server: 151.241.19.36
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -79,62 +79,6 @@ proxies:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
   servername: frames.larchstatic.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 08 - xiaohe
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 09 - xiaohe
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 10 - xiaohe
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 11 - xiaohe
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 proxy-groups:
@@ -149,10 +93,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 06 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 07 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 08 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 09 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 10 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -165,9 +105,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 06 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 07 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 08 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 09 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 10 - xiaohe
-  - 🇦🇪 阿联酋 (UAE) 11 - xiaohe
 rules:
 - MATCH,PROXIES

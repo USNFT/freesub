@@ -30,7 +30,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 03 - xiaohe
   type: vless
@@ -44,7 +44,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 04 - xiaohe
   type: vless
@@ -58,7 +58,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 05 - xiaohe
   type: vless
@@ -72,7 +72,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 06 - xiaohe
   type: vless
@@ -114,7 +114,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 09 - xiaohe
   type: vless
@@ -128,7 +128,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 10 - xiaohe
   type: vless
@@ -156,7 +156,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 12 - xiaohe
   type: vless
@@ -170,7 +170,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 13 - xiaohe
   type: vless
@@ -198,7 +198,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 15 - xiaohe
   type: vless
@@ -216,6 +216,48 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 16 - xiaohe
   type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇮🇱 以色列 (Israel) 17 - xiaohe
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇮🇱 以色列 (Israel) 18 - xiaohe
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇮🇱 以色列 (Israel) 19 - xiaohe
+  type: vless
   server: 153.56.229.218
   port: 443
   uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
@@ -227,48 +269,6 @@ proxies:
     short-id: e572b6579ea525d4
   servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇮🇱 以色列 (Israel) 17 - xiaohe
-  type: vless
-  server: 176.100.36.37
-  port: 443
-  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws
-    short-id: 95c9f24dd9ad36d3
-  servername: c46805t.ee3.h1clayd.click
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-- name: 🇮🇱 以色列 (Israel) 18 - xiaohe
-  type: vless
-  server: 176.100.36.37
-  port: 443
-  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws
-    short-id: 95c9f24dd9ad36d3
-  servername: c46805t.ee3.h1clayd.click
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-- name: 🇮🇱 以色列 (Israel) 19 - xiaohe
-  type: vless
-  server: 13.141.37.4
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: 92aee92130b46fe2
-  servername: 6bf329t.nl22.h1clayd.shop
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 20 - xiaohe
   type: vless
   server: 153.56.229.207
@@ -285,20 +285,6 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇮🇱 以色列 (Israel) 21 - xiaohe
   type: vless
-  server: 13.141.36.63
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇮🇱 以色列 (Israel) 22 - xiaohe
-  type: vless
   server: 195.206.235.202
   port: 443
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
@@ -311,19 +297,46 @@ proxies:
   servername: 4935e4t.de25.h1clayd.click
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇮🇱 以色列 (Israel) 23 - xiaohe
+- name: 🇮🇱 以色列 (Israel) 22 - xiaohe
   type: vless
-  server: 170.168.12.18
-  port: 8443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  server: 195.206.235.36
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg
-    short-id: 583da7ff2ec7efa9
-  servername: betmenvpn.store
+    public-key: NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg
+    short-id: b6940e405b303656
+  servername: be7b96t.nl1.h1clayd.click
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇮🇱 以色列 (Israel) 23 - xiaohe
+  type: vless
+  server: 196.196.148.247
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.h1clayd.click
   client-fingerprint: firefox
+- name: 🇮🇱 以色列 (Israel) 24 - xiaohe
+  type: vless
+  server: 13.141.37.4
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+  servername: 6bf329t.nl22.h1clayd.shop
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -353,6 +366,7 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 21 - xiaohe
   - 🇮🇱 以色列 (Israel) 22 - xiaohe
   - 🇮🇱 以色列 (Israel) 23 - xiaohe
+  - 🇮🇱 以色列 (Israel) 24 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -381,5 +395,6 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 21 - xiaohe
   - 🇮🇱 以色列 (Israel) 22 - xiaohe
   - 🇮🇱 以色列 (Israel) 23 - xiaohe
+  - 🇮🇱 以色列 (Israel) 24 - xiaohe
 rules:
 - MATCH,PROXIES

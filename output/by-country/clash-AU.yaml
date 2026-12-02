@@ -5,12 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
-  type: hysteria2
-  server: 15.135.59.216
+  type: vless
+  server: 51.161.204.242
   port: 443
-  password: elysia-hy2-d2d1618c91fa
+  uuid: 3c778768-d511-4221-8be3-3eba45640e9e
   udp: true
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24
+    short-id: d432fe14bbdc17f6
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
