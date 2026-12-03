@@ -25,47 +25,15 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  type: vless
-  server: 40.233.14.223
-  port: 61263
-  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
+  type: vmess
+  server: 38.60.224.173
+  port: 32153
+  uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  servername: www.cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  type: vless
-  server: 40.233.14.223
-  port: 61263
-  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
-  type: vless
-  server: 40.233.14.223
-  port: 61263
-  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,8 +42,6 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,7 +50,5 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
 rules:
 - MATCH,PROXIES
