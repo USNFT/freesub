@@ -6,17 +6,31 @@ log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
   type: vless
-  server: my1.oh-node.com
-  port: 443
-  uuid: 1eb1ab2f-15d1-4a99-b824-fc329ac45640
+  server: my-kajang-01.822997.xyz
+  port: 50022
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ
-    short-id: c9873452e00ba0bd
-  servername: www.setel.com
-  client-fingerprint: chrome
+    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+    short-id: 0e27c135
+  servername: apple.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+- name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  type: vless
+  server: my-kajang-01.822997.xyz
+  port: 50022
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+    short-id: 0e27c135
+  servername: apple.com
+  client-fingerprint: ios
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -24,11 +38,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
 rules:
 - MATCH,PROXIES

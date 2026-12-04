@@ -18,17 +18,49 @@ proxies:
   servername: bobaibiba.site
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  type: vless
+  server: fi3.nucu4ka.space
+  port: 4443
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  servername: bobaibiba.site
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  type: vless
+  server: 144.31.119.115
+  port: 4443
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  servername: bobaibiba.site
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -6,16 +6,9 @@ log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
   type: hysteria2
-  server: 203.198.86.142
+  server: 29416f2f-tpsyo0-tujecz-1qkeg.nw4.hyhuawei.com
   port: 443
-  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  udp: true
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
+  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
   udp: true
   skip-cert-verify: true
 proxy-groups:
@@ -24,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

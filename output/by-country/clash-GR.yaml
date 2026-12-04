@@ -6,21 +6,21 @@ log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - xiaohe
   type: hysteria2
-  server: 128.254.186.146
+  server: 128.254.186.113
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 02 - xiaohe
   type: hysteria2
-  server: 128.254.186.38
+  server: 128.254.186.190
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 03 - xiaohe
   type: hysteria2
-  server: 128.254.186.113
+  server: 128.254.186.163
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
@@ -34,42 +34,42 @@ proxies:
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 05 - xiaohe
   type: hysteria2
-  server: 128.254.186.163
+  server: 128.254.186.146
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 06 - xiaohe
   type: hysteria2
-  server: 128.254.186.57
+  server: 128.254.186.38
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 07 - xiaohe
   type: hysteria2
-  server: 128.254.186.190
+  server: 128.254.186.146
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 08 - xiaohe
   type: hysteria2
-  server: 128.254.186.213
+  server: 128.254.186.82
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 09 - xiaohe
   type: hysteria2
-  server: 128.254.186.38
+  server: 128.254.186.213
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 10 - xiaohe
   type: hysteria2
-  server: 128.254.186.80
+  server: 128.254.186.146
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
@@ -83,28 +83,14 @@ proxies:
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 12 - xiaohe
   type: hysteria2
-  server: 128.254.186.222
+  server: 128.254.186.38
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   skip-cert-verify: true
 - name: 🇬🇷 希腊 (Greece) 13 - xiaohe
   type: hysteria2
-  server: 128.254.186.82
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  skip-cert-verify: true
-- name: 🇬🇷 希腊 (Greece) 14 - xiaohe
-  type: hysteria2
   server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  skip-cert-verify: true
-- name: 🇬🇷 希腊 (Greece) 15 - xiaohe
-  type: hysteria2
-  server: 128.254.186.146
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
@@ -127,8 +113,6 @@ proxy-groups:
   - 🇬🇷 希腊 (Greece) 11 - xiaohe
   - 🇬🇷 希腊 (Greece) 12 - xiaohe
   - 🇬🇷 希腊 (Greece) 13 - xiaohe
-  - 🇬🇷 希腊 (Greece) 14 - xiaohe
-  - 🇬🇷 希腊 (Greece) 15 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -147,7 +131,5 @@ proxy-groups:
   - 🇬🇷 希腊 (Greece) 11 - xiaohe
   - 🇬🇷 希腊 (Greece) 12 - xiaohe
   - 🇬🇷 希腊 (Greece) 13 - xiaohe
-  - 🇬🇷 希腊 (Greece) 14 - xiaohe
-  - 🇬🇷 希腊 (Greece) 15 - xiaohe
 rules:
 - MATCH,PROXIES
