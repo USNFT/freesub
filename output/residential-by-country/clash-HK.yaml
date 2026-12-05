@@ -5,10 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  type: hysteria2
-  server: 29416f2f-tpsyo0-tujecz-1qkeg.nw4.hyhuawei.com
+  type: vless
+  server: 210.0.244.253
   port: 443
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  type: hysteria2
+  server: cf4ac191-tpsyo0-ts3rye-mrtr.nw4.hyhuawei.com
+  port: 443
+  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
   udp: true
   skip-cert-verify: true
 proxy-groups:
@@ -17,11 +30,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 01 - xiaohe
   type: vless
-  server: 201.4.100.9
+  server: chongshifei.cpminig.com
   port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
+    public-key: RiEfCp2R7ONmTBra-OV5ipNWvMxR6xsU2ajn1iwwMA0
+    short-id: 7076ab5bed
+  servername: www.viettel.com.vn
+  client-fingerprint: ios
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
 rules:
 - MATCH,PROXIES

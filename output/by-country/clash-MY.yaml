@@ -20,17 +20,31 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
   type: vless
-  server: my-kajang-01.822997.xyz
-  port: 50022
-  uuid: 31860780-52e5-4778-883f-899b6a478a0e
+  server: chongshifei.cpminig.com
+  port: 443
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-    short-id: 0e27c135
-  servername: apple.com
-  client-fingerprint: ios
+    public-key: Wrd-edFwy_loFz3HohP24bbff-V-jxbayYt82tzprk8
+    short-id: 5d9ed463
+  servername: www.maxis.com.my
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
+  type: vless
+  server: v6hn.mediastok.shop
+  port: 2411
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+  servername: v6hn.mediastok.shop
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -39,6 +53,7 @@ proxy-groups:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +61,6 @@ proxy-groups:
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
