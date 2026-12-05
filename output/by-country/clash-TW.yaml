@@ -19,22 +19,29 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
-  type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  type: vless
+  server: 103.246.219.152
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 103.246.219.152
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: YlijfGmWucFyK7CWFSvhzNw9
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -62,7 +69,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -83,14 +90,14 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -103,12 +110,19 @@ proxies:
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - xiaohe
-  type: hysteria2
-  server: 160.187.100.109
+  type: vless
+  server: 103.246.219.152
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 15 - xiaohe
   type: hysteria2
   server: 103.115.109.49
@@ -125,7 +139,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -139,9 +153,9 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
   type: hysteria2
-  server: sky1.tw.fastline0927.com
+  server: 103.115.109.49
   port: 443
-  password: YlijfGmWucFyK7CWFSvhzNw9
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
@@ -153,32 +167,25 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 21 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 22 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 23 - xiaohe
-  type: vless
-  server: sky1.tw.fastline0927.com
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
   port: 443
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
-  tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 24 - xiaohe
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
@@ -195,7 +202,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 26 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -209,9 +216,9 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 28 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: sky1.tw.fastline0927.com
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: YlijfGmWucFyK7CWFSvhzNw9
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 29 - xiaohe
@@ -230,26 +237,12 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 31 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 32 - xiaohe
-  type: hysteria2
-  server: 103.115.109.49
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  udp: true
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 33 - xiaohe
-  type: hysteria2
-  server: 103.115.109.49
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  udp: true
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 34 - xiaohe
   type: vless
   server: sky1.tw.fastline0927.com
   port: 443
@@ -263,27 +256,55 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇹🇼 中国台湾 (Taiwan) 35 - xiaohe
+- name: 🇹🇼 中国台湾 (Taiwan) 33 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 34 - xiaohe
+  type: hysteria2
+  server: sky1.tw.fastline0927.com
+  port: 443
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  udp: true
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 35 - xiaohe
+  type: vless
+  server: sky1.tw.fastline0927.com
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 36 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 37 - xiaohe
-  type: hysteria2
-  server: 103.115.109.49
+  type: vless
+  server: sky1.tw.fastline0927.com
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
+  tls: true
   skip-cert-verify: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 38 - xiaohe
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
@@ -293,28 +314,28 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 39 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: sky1.tw.fastline0927.com
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: YlijfGmWucFyK7CWFSvhzNw9
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 40 - xiaohe
   type: vless
-  server: 202.160.76.247
-  port: 51121
-  uuid: 027b3aee-845e-4885-a213-f4b3dedf2635
+  server: sky1.tw.fastline0927.com
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg
-    short-id: 8a27f139
-  servername: apple.com
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇹🇼 中国台湾 (Taiwan) 41 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -327,40 +348,12 @@ proxies:
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 43 - xiaohe
-  type: vless
-  server: chongshifei.cpminig.com
-  port: 443
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: ALOyx-h88SpAkxtHAggEfHUr1XRaX38HfWmaCz7Ipzc
-    short-id: 6569138a3ac87a88
-  servername: www.tsmc.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇹🇼 中国台湾 (Taiwan) 44 - xiaohe
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 45 - xiaohe
-  type: vless
-  server: hp.cpminig.com
-  port: 443
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: v5Sy2Fkl0If1zrxGtwlPb5u8jQ3tzaI1HXhqsu0_8zs
-    short-id: 655bfcf5
-  servername: www.pts.org.tw
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -409,8 +402,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 41 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 42 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 43 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 44 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 45 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -459,7 +450,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 41 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 42 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 43 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 44 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 45 - xiaohe
 rules:
 - MATCH,PROXIES

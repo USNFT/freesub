@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 - xiaohe
+- name: 🇱🇾 LY 01 - xiaohe
   type: vless
-  server: chongshifei.cpminig.com
-  port: 443
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  server: 196.196.149.13
+  port: 25661
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: RiEfCp2R7ONmTBra-OV5ipNWvMxR6xsU2ajn1iwwMA0
-    short-id: 7076ab5bed
-  servername: www.viettel.com.vn
-  client-fingerprint: ios
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: ''
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇱🇾 LY 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇱🇾 LY 01 - xiaohe
 rules:
 - MATCH,PROXIES
