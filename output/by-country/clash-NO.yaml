@@ -4,18 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - xiaohe
+- name: 🇳🇴 挪威 (Norway) 01 - xiaohe
   type: vless
-  server: lt.glassgrove.cloud
+  server: 91.217.206.61
   port: 443
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
-    short-id: a1ab5a56bcca15
-  servername: lt.glassgrove.cloud
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  servername: no2.starmy.store
   client-fingerprint: ''
   flow: xtls-rprx-vision
 proxy-groups:
@@ -23,12 +23,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - xiaohe
+  - 🇳🇴 挪威 (Norway) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - xiaohe
+  - 🇳🇴 挪威 (Norway) 01 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,66 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇾 LY 01 - xiaohe
+  type: vless
+  server: 196.199.122.3
+  port: 25661
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇱🇾 LY 02 - xiaohe
+  type: vless
+  server: 196.196.149.13
+  port: 25661
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇱🇾 LY 03 - xiaohe
+  type: vless
+  server: 196.196.149.13
+  port: 25661
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇾 LY 01 - xiaohe
+  - 🇱🇾 LY 02 - xiaohe
+  - 🇱🇾 LY 03 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇾 LY 01 - xiaohe
+  - 🇱🇾 LY 02 - xiaohe
+  - 🇱🇾 LY 03 - xiaohe
+rules:
+- MATCH,PROXIES
