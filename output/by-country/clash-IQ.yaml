@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇶 IQ 01 - xiaohe
+  type: vless
+  server: 81.90.25.216
+  port: 443
+  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
+    short-id: 072e288e84e5dd58
+  servername: gm2.cdnbeelinebp.space
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇮🇶 IQ 02 - xiaohe
+  type: vless
+  server: gm2.cdnbeelinebp.space
+  port: 443
+  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
+    short-id: 072e288e84e5dd58
+  servername: gm2.cdnbeelinebp.space
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇶 IQ 01 - xiaohe
+  - 🇮🇶 IQ 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇶 IQ 01 - xiaohe
+  - 🇮🇶 IQ 02 - xiaohe
+rules:
+- MATCH,PROXIES
