@@ -19,12 +19,83 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: ss
-  server: 194.87.41.228
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
+  type: vless
+  server: 107.181.155.172
+  port: 4545
+  uuid: 169f777d-1918-4104-ab8c-7ab9a868515d
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  type: vless
+  server: 107.181.155.172
+  port: 4545
+  uuid: cc7d7117-bfcc-447a-a985-90549ba4ddb6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  type: vless
+  server: 107.181.155.172
+  port: 4545
+  uuid: 569c70d7-dc97-49da-ab85-8fefd27edf24
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  type: vless
+  server: 107.181.155.172
+  port: 4545
+  uuid: b5fa8497-0473-44e0-b85c-30e3151ba72a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  type: vless
+  server: 107.181.155.172
+  port: 4545
+  uuid: 732065d9-b731-4199-95ce-232baf296246
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  type: vless
+  server: merhaba-up.myservicehptt11.ir
+  port: 49449
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs
+    short-id: 72e9a40fc021f365
+  servername: firefox.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +103,11 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +115,10 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 rules:
 - MATCH,PROXIES

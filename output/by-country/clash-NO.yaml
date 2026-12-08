@@ -6,31 +6,17 @@ log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - xiaohe
   type: vless
-  server: 91.217.206.61
-  port: 443
+  server: 185.181.61.35
+  port: 8443
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  servername: no2.starmy.store
-  client-fingerprint: ''
-  flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 02 - xiaohe
-  type: vless
-  server: 91.217.206.61
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  servername: no2.starmy.store
-  client-fingerprint: chrome
+    public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
+    short-id: 80658c8c412c90a1
+  servername: no1.nfnpx.online
+  client-fingerprint: edge
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -38,13 +24,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇴 挪威 (Norway) 01 - xiaohe
-  - 🇳🇴 挪威 (Norway) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇳🇴 挪威 (Norway) 01 - xiaohe
-  - 🇳🇴 挪威 (Norway) 02 - xiaohe
 rules:
 - MATCH,PROXIES
