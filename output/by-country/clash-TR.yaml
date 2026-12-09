@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: vless
-  server: 64.49.15.180
-  port: 2083
-  uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747
+  type: hysteria2
+  server: sin1.nihaoschool.space
+  port: 443
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
   udp: true
-  tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU
-    short-id: 8f1672adae6b9a11
-  servername: tajomk.co.uk
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vless
   server: 206.1.96.242
