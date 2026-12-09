@@ -16,7 +16,35 @@ proxies:
     public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
     short-id: e6052385636f0700
   servername: www.bing.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  type: vless
+  server: gsqsjwwszgbkfgdybf.jiedddym.com
+  port: 443
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
+    short-id: c30f48f551c0b88d
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  type: vless
+  server: wwzgtysbrdrhflgjddmhxc.jiedddym.com
+  port: 443
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: wZWWm4s3AKl0Taz_7E49wM_N5orGcsERB9YXqiqngU0
+    short-id: b0953dfd509de692
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -24,11 +52,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
