@@ -48,47 +48,19 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   type: vless
-  server: 201.4.100.9
-  port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  server: hk3n.wxgqlfx.vip
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+  servername: www.apple.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  type: vless
-  server: hk3n.wxgqlfx.vip
-  port: 35193
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  type: vless
-  server: hk3n.wxgqlfx.vip
-  port: 35193
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  servername: www.apple.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
   type: vless
   server: 156.226.168.221
   port: 35193
@@ -112,8 +84,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -124,7 +94,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
 rules:
 - MATCH,PROXIES

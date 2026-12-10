@@ -5,17 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  type: vless
+  server: 84.75.64.217
+  port: 443
+  uuid: 03ab0f01-4bff-4fc1-bdd4-5f5aed63e9d9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4
+    short-id: 21bd66a6eed6fbff
+  servername: 875527t.de-p2.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: hysteria2
   server: sin1.nihaoschool.space
   port: 443
   password: 0456b119-77f5-4262-9220-a4ce928de66a
   udp: true
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   type: vless
   server: 206.1.96.242
   port: 4545
-  uuid: b5fa8497-0473-44e0-b85c-30e3151ba72a
+  uuid: cc7d7117-bfcc-447a-a985-90549ba4ddb6
   udp: true
   tls: true
   skip-cert-verify: true
@@ -24,6 +38,13 @@ proxies:
     short-id: 1d1307693a8f18f9
   servername: www.aparat.com
   client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  type: hysteria2
+  server: sin1.nihaoschool.space
+  port: 443
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
+  udp: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +52,8 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -38,5 +61,7 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
 rules:
 - MATCH,PROXIES
