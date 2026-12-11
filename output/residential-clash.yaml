@@ -4,63 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
   type: vless
-  server: 179.254.94.184
+  server: 154.9.247.40
   port: 443
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  servername: www.bing.com
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇨🇭 瑞士 (Switzerland) 02 (家宽) - xiaohe
-  type: vless
-  server: swi-mws.msemse.ru
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
-    short-id: eb13cdb2a5bce514
-  servername: swi-mws.msemse.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇫🇮 芬兰 (Finland) 03 (家宽) - xiaohe
-  type: vless
-  server: fi-outgress.cdn.msemse.ru
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: firefox
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇨🇭 瑞士 (Switzerland) 02 (家宽) - xiaohe
-  - 🇫🇮 芬兰 (Finland) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇨🇭 瑞士 (Switzerland) 02 (家宽) - xiaohe
-  - 🇫🇮 芬兰 (Finland) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
