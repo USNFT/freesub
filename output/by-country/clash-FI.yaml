@@ -6,21 +6,49 @@ log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
   type: vless
-  server: 144.31.119.0
+  server: fin6.starmy.store
   port: 443
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg
-    short-id: 29455a3a790acbd0
-  servername: 3mcfn.67resserv67.info
-  client-fingerprint: firefox
+    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
+    short-id: a1de153fb7a7709c
+  servername: fin6.starmy.store
+  client-fingerprint: edge
   flow: xtls-rprx-vision
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
   type: vless
-  server: 45.15.165.61
+  server: 77.83.247.149
+  port: 443
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  type: vless
+  server: 201.24.125.191
+  port: 25570
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  type: vless
+  server: leviko-fi6572.shopingggg.ir
   port: 443
   uuid: fab71197-5598-4a76-bbae-2fa987aee399
   udp: true
@@ -32,27 +60,6 @@ proxies:
   servername: fi.nepulsed.org
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  type: vless
-  server: 144.31.129.48
-  port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
-    short-id: e5853a24e1dcb789
-  servername: fi1.s812331.shop
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  type: hysteria2
-  server: 31.76.21.209
-  port: 443
-  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
-  udp: true
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

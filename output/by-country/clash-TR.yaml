@@ -6,25 +6,30 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vless
-  server: 144.31.130.96
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  server: leviko-tr6108.shopingggg.ir
+  port: 4545
+  uuid: b5fa8497-0473-44e0-b85c-30e3151ba72a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: ss
-  server: 45.92.219.110
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  type: vless
+  server: trtn.fusetea.ir
+  port: 4545
+  uuid: 22aedab0-a9f2-4870-8dd1-4e16833c2b31
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
+  servername: www.aparat.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
