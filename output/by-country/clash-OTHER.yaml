@@ -6,18 +6,12 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.3.98
-  port: 443
-  uuid: 44eae030-290b-4083-8102-6f8bab05701b
+  server: 86.54.42.183
+  port: 49345
+  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: cfvvv-ev1.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cfvvv-ev1.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select

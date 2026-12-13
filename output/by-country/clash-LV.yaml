@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  type: vless
+  server: 193.42.127.33
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 4523f6666f8f0588
+  servername: media.leadsyn.space
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  type: vless
+  server: media.leadsyn.space
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 4523f6666f8f0588
+  servername: media.leadsyn.space
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+rules:
+- MATCH,PROXIES
