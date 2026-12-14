@@ -1,0 +1,93 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  type: vless
+  server: pl3.omgcloud.ru
+  port: 443
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
+  type: vless
+  server: 91.196.161.76
+  port: 443
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  type: vless
+  server: pl3.omgcloud.ru
+  port: 443
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  type: vless
+  server: pl3.omgcloud.ru
+  port: 443
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  type: vless
+  server: pl3.omgcloud.ru
+  port: 443
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+rules:
+- MATCH,PROXIES

@@ -4,18 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
+- name: 🇱🇾 LY 01 - xiaohe
   type: vless
-  server: portal.leadsales.org
+  server: 196.242.3.52
   port: 443
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: fpXAZiVUK7k4WglkCfbGgJsHkR358nIDFfRb6IZc_GA
-    short-id: c6bd799cb74fc3f4
-  servername: portal.leadsales.org
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 proxy-groups:
@@ -23,12 +23,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
+  - 🇱🇾 LY 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
+  - 🇱🇾 LY 01 - xiaohe
 rules:
 - MATCH,PROXIES
