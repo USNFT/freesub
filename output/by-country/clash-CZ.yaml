@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇿 捷克 (Czechia) 01 - xiaohe
+  type: vless
+  server: se.shahankhan.ir
+  port: 443
+  uuid: 3a01987c-3c82-410f-aee8-73a839456dfe
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ
+    short-id: 48f26c013f
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇿 捷克 (Czechia) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇿 捷克 (Czechia) 01 - xiaohe
+rules:
+- MATCH,PROXIES
