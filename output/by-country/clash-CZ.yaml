@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czechia) 01 - xiaohe
-  type: vless
-  server: se.shahankhan.ir
-  port: 443
-  uuid: 3a01987c-3c82-410f-aee8-73a839456dfe
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ
-    short-id: 48f26c013f
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select

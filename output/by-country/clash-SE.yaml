@@ -6,53 +6,32 @@ log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - xiaohe
   type: ss
-  server: 138.199.55.243
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  type: vless
-  server: 62.93.166.155
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
-  type: vless
-  server: 138.199.55.246
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
   type: vless
   server: 62.93.166.155
@@ -79,7 +58,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   type: vless
@@ -107,11 +86,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   type: vless
-  server: leviko-se2967.shopingggg.ir
+  server: 62.93.166.168
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -125,30 +104,144 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
   type: vless
-  server: 153.56.231.178
+  server: 109.66.98.59
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: ''
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
   type: vless
-  server: 153.56.231.178
+  server: 109.66.98.59
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: random
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: a556f948-42cc-4746-9f68-9a501cf40e8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: c45ff544-1c1b-425d-80a7-467c4fc8f223
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: e9ba22e6-6a65-404a-a117-7a512332506e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: 38fb8354-b664-4c72-b33b-38ff00021b6c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典 (Sweden) 19 - xiaohe
+  type: vless
+  server: e9cc2et.se-p1.hopnode.icu
+  port: 443
+  uuid: a556f948-42cc-4746-9f68-9a501cf40e8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -165,6 +258,14 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -181,5 +282,13 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
 rules:
 - MATCH,PROXIES
