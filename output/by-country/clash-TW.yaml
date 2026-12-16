@@ -27,7 +27,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -55,7 +55,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -76,35 +76,35 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - xiaohe
   type: hysteria2
-  server: 103.115.109.49
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - xiaohe
   type: hysteria2
-  server: 160.187.100.109
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 160.187.100.109
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 15 - xiaohe
   type: hysteria2
-  server: vpn-tw-002.fastervpn.world
+  server: 103.115.109.49
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
@@ -117,6 +117,27 @@ proxies:
   udp: true
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
   port: 443
@@ -145,6 +166,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 15 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 16 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -167,5 +191,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 15 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 16 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
 rules:
 - MATCH,PROXIES
