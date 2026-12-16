@@ -6,14 +6,14 @@ log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01 - xiaohe
   type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 瑞士 (Switzerland) 02 - xiaohe
   type: ss
-  server: 23.166.88.127
+  server: 23.166.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,52 +27,46 @@ proxies:
   udp: true
 - name: 🇨🇭 瑞士 (Switzerland) 04 - xiaohe
   type: ss
-  server: 23.166.88.127
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 瑞士 (Switzerland) 05 - xiaohe
   type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
   udp: true
 - name: 🇨🇭 瑞士 (Switzerland) 06 - xiaohe
   type: ss
-  server: 79.127.184.75
+  server: 23.166.88.147
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 瑞士 (Switzerland) 07 - xiaohe
-  type: vless
-  server: 45.90.59.15
-  port: 443
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇨🇭 瑞士 (Switzerland) 08 - xiaohe
   type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: e5bf7369f94cab43
-  servername: www.apple.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 - name: 🇨🇭 瑞士 (Switzerland) 09 - xiaohe
   type: vless
   server: 208.69.78.217
@@ -85,20 +79,35 @@ proxies:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
     short-id: e5bf7369f94cab43
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇨🇭 瑞士 (Switzerland) 10 - xiaohe
   type: vless
-  server: 153.56.229.45
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: nl03.oasisv.su
+  port: 8445
+  uuid: b20ddec0-8de1-4cb5-bad3-dc923a7ec6eb
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  servername: db66aft.ch1.h1clayd.click
-  client-fingerprint: chrome
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: e632bdae512b4ccc
+  servername: nl03.oasisv.su
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇨🇭 瑞士 (Switzerland) 11 - xiaohe
+  type: vless
+  server: 45.90.59.15
+  port: 443
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: 19253fae84102271
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,6 +123,7 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 08 - xiaohe
   - 🇨🇭 瑞士 (Switzerland) 09 - xiaohe
   - 🇨🇭 瑞士 (Switzerland) 10 - xiaohe
+  - 🇨🇭 瑞士 (Switzerland) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -129,5 +139,6 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 08 - xiaohe
   - 🇨🇭 瑞士 (Switzerland) 09 - xiaohe
   - 🇨🇭 瑞士 (Switzerland) 10 - xiaohe
+  - 🇨🇭 瑞士 (Switzerland) 11 - xiaohe
 rules:
 - MATCH,PROXIES

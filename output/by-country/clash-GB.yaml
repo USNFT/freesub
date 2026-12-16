@@ -5,27 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - xiaohe
+  type: vless
+  server: 176.126.194.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 02 - xiaohe
+  type: vless
+  server: 176.126.194.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 03 - xiaohe
   type: ss
   server: 185.116.172.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 02 - xiaohe
-  type: vless
-  server: 82.148.230.250
-  port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+- name: 🇬🇧 英国 (United Kingdom) 04 - xiaohe
+  type: ss
+  server: 185.116.172.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 03 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 05 - xiaohe
   type: vless
   server: 82.148.230.249
   port: 443
@@ -38,34 +59,6 @@ proxies:
     short-id: ae003b493b7cb759
   servername: www.apple.com
   client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 04 - xiaohe
-  type: vless
-  server: 82.148.230.249
-  port: 443
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 05 - xiaohe
-  type: vless
-  server: 82.148.230.250
-  port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 06 - xiaohe
   type: vless
@@ -107,23 +100,9 @@ proxies:
     public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
     short-id: ae003b493b7cb759
   servername: www.apple.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 09 - xiaohe
-  type: vless
-  server: 82.148.230.250
-  port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 10 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 09 - xiaohe
   type: vless
   server: 82.148.230.249
   port: 443
@@ -137,7 +116,7 @@ proxies:
   servername: www.apple.com
   client-fingerprint: safari
   flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 11 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 10 - xiaohe
   type: vless
   server: 82.148.230.250
   port: 443
@@ -149,21 +128,28 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 11 - xiaohe
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 12 - xiaohe
   type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 13 - xiaohe
   type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 14 - xiaohe
   type: ss
@@ -173,48 +159,34 @@ proxies:
   password: n87cM0Lv7Y3T
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 15 - xiaohe
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 87.82.206.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 16 - xiaohe
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  type: vless
+  server: 87.82.206.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 17 - xiaohe
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 18 - xiaohe
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 19 - xiaohe
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 20 - xiaohe
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 21 - xiaohe
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -227,7 +199,158 @@ proxies:
     short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
   client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 18 - xiaohe
+  type: vless
+  server: 87.82.206.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 19 - xiaohe
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 20 - xiaohe
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 21 - xiaohe
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 22 - xiaohe
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 23 - xiaohe
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 24 - xiaohe
+  type: vless
+  server: 87.82.61.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 25 - xiaohe
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 26 - xiaohe
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 27 - xiaohe
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇬🇧 英国 (United Kingdom) 28 - xiaohe
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇬🇧 英国 (United Kingdom) 29 - xiaohe
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 30 - xiaohe
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -240,122 +363,33 @@ proxies:
     short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
   client-fingerprint: ios
-- name: 🇬🇧 英国 (United Kingdom) 23 - xiaohe
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇬🇧 英国 (United Kingdom) 24 - xiaohe
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 25 - xiaohe
-  type: vless
-  server: 87.82.206.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 26 - xiaohe
-  type: ss
-  server: 198.244.167.206
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: zRZNBszYyWo5
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 27 - xiaohe
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🇬🇧 英国 (United Kingdom) 28 - xiaohe
-  type: vless
-  server: 87.82.206.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 29 - xiaohe
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 30 - xiaohe
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 31 - xiaohe
   type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  server: 172.99.190.240
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-  client-fingerprint: edge
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 32 - xiaohe
   type: vless
-  server: 46.250.250.149
+  server: 46.250.240.80
   port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: edge
 - name: 🇬🇧 英国 (United Kingdom) 33 - xiaohe
   type: vless
   server: 46.250.240.80
@@ -381,33 +415,34 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
     short-id: 3611e663b53177f2
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: ios
 - name: 🇬🇧 英国 (United Kingdom) 35 - xiaohe
   type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  server: 185.122.167.103
+  port: 59130
+  uuid: b771804e-a62c-429f-a56c-9f0a452d8f6e
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: ios
+    public-key: 6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo
+    short-id: '14'
+  servername: nvplm.stg.nvidia.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 36 - xiaohe
   type: vless
-  server: 46.250.240.80
+  server: 46.250.250.149
   port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: firefox
 - name: 🇬🇧 英国 (United Kingdom) 37 - xiaohe
   type: vless
   server: 46.250.240.80
@@ -433,21 +468,35 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
     short-id: 3611e663b53177f2
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: safari
 - name: 🇬🇧 英国 (United Kingdom) 39 - xiaohe
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 40 - xiaohe
   type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  server: lnd.onlysima.com
+  port: 443
+  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 40 - xiaohe
+    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
+  servername: lnd.onlysima.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 41 - xiaohe
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 42 - xiaohe
   type: vless
   server: lnd.onlysima.com
   port: 443
@@ -460,45 +509,19 @@ proxies:
   servername: lnd.onlysima.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇬🇧 英国 (United Kingdom) 41 - xiaohe
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 42 - xiaohe
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - name: 🇬🇧 英国 (United Kingdom) 43 - xiaohe
   type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  server: lnd.onlysima.com
+  port: 443
+  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
+    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
+  servername: lnd.onlysima.com
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 44 - xiaohe
   type: vless
   server: 46.250.250.149
@@ -511,7 +534,7 @@ proxies:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
     short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: safari
 - name: 🇬🇧 英国 (United Kingdom) 45 - xiaohe
   type: vless
   server: lnd.onlysima.com
@@ -527,6 +550,20 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇬🇧 英国 (United Kingdom) 46 - xiaohe
   type: vless
+  server: 82.148.230.249
+  port: 443
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+- name: 🇬🇧 英国 (United Kingdom) 47 - xiaohe
+  type: vless
   server: 46.250.250.149
   port: 2053
   uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
@@ -537,20 +574,46 @@ proxies:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
     short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇬🇧 英国 (United Kingdom) 47 - xiaohe
-  type: ss
-  server: 94.156.250.148
-  port: 7001
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-  udp: true
+  client-fingerprint: chrome
 - name: 🇬🇧 英国 (United Kingdom) 48 - xiaohe
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 49 - xiaohe
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 50 - xiaohe
   type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 51 - xiaohe
+  type: ss
+  server: 82.38.31.214
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -605,6 +668,9 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 46 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 47 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 48 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 49 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 50 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 51 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -658,5 +724,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 46 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 47 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 48 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 49 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 50 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 51 - xiaohe
 rules:
 - MATCH,PROXIES

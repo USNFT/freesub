@@ -6,17 +6,17 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   type: vless
-  server: 31.77.75.78.sslip.io
-  port: 49184
-  uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
+  server: 45.198.0.190
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: UjcoHYqMPTvSH_fqVilcb9_dOfTRBJxlPMRmyVyq6kM
-    short-id: c17e7460a1
-  servername: 31.77.75.78.sslip.io
-  client-fingerprint: firefox
+    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: ''
   flow: xtls-rprx-vision
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   type: vless
@@ -30,7 +30,7 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: randomized
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   type: vless
@@ -47,27 +47,6 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  type: ss
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-  udp: true
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  type: vless
-  server: 31.77.75.78.sslip.io
-  port: 443
-  uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IWIGuMLNBDucKMkJA7oPvZJZmi7jJC8Xv58X6-G6rGY
-    short-id: e558699e
-  servername: 31.77.75.78.sslip.io
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
   type: vless
   server: 55661dt.nl15.fenwould.pics
   port: 443
@@ -80,6 +59,20 @@ proxies:
     short-id: e1fe01eaac657173
   servername: 55661dt.nl15.fenwould.pics
   client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  type: vless
+  server: 45.198.0.190
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -90,7 +83,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,6 +93,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
 rules:
 - MATCH,PROXIES

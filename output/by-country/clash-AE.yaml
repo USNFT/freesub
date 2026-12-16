@@ -13,28 +13,21 @@ proxies:
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 03 - xiaohe
-  type: vless
-  server: 31.76.249.241
-  port: 443
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-    short-id: 4fa44664f6a566d3
-  servername: grr.milas.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 04 - xiaohe
   type: vless
-  server: 31.58.212.162
+  server: 31.58.212.10
   port: 443
   uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
@@ -44,11 +37,11 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 05 - xiaohe
   type: vless
-  server: 31.58.212.10
+  server: 31.58.212.162
   port: 443
   uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
@@ -62,6 +55,20 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
   type: vless
+  server: 31.58.212.162
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
+  type: vless
   server: 31.58.212.10
   port: 443
   uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
@@ -72,20 +79,6 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
-  type: vless
-  server: 31.59.197.17
-  port: 443
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 08 - xiaohe
@@ -100,7 +93,7 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 09 - xiaohe
   type: vless
@@ -118,65 +111,59 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 10 - xiaohe
   type: vless
-  server: 31.59.197.38
+  server: 217.60.132.14
   port: 443
-  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 11 - xiaohe
-  type: vless
-  server: 31.59.197.10
-  port: 443
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 12 - xiaohe
-  type: vless
-  server: 31.59.197.51
-  port: 443
-  uuid: 94b69e7e-db78-4294-bc32-1b5e9df5c5ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 13 - xiaohe
   type: hysteria2
-  server: 217.60.94.247
+  server: 31.58.118.183
   port: 443
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   udp: true
   skip-cert-verify: true
-- name: 🇦🇪 阿联酋 (UAE) 14 - xiaohe
-  type: vless
-  server: 217.60.30.229
+- name: 🇦🇪 阿联酋 (UAE) 12 - xiaohe
+  type: hysteria2
+  server: dc1.evilnet.lat
   port: 443
-  uuid: 97575569-e2d0-4ddf-9e05-8c13879ae73f
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  skip-cert-verify: true
+- name: 🇦🇪 阿联酋 (UAE) 13 - xiaohe
+  type: vless
+  server: 217.60.132.11
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
-  servername: gm2.omgcloud.ru
-  client-fingerprint: edge
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 14 - xiaohe
+  type: vless
+  server: 217.60.132.11
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 15 - xiaohe
   type: vless
@@ -193,85 +180,38 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 16 - xiaohe
-  type: hysteria2
-  server: 31.58.118.183
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  skip-cert-verify: true
-- name: 🇦🇪 阿联酋 (UAE) 17 - xiaohe
   type: vless
-  server: 217.60.132.11
+  server: 31.76.249.241
   port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
+    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
+    short-id: 4fa44664f6a566d3
+  servername: grr.milas.click
   client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 17 - xiaohe
+  type: vless
+  server: 31.76.249.241
+  port: 443
+  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
+    short-id: 4fa44664f6a566d3
+  servername: grr.milas.click
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 18 - xiaohe
   type: vless
-  server: 217.60.132.11
+  server: 31.59.159.25
   port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 19 - xiaohe
-  type: vless
-  server: gm.omgcloud.ru
-  port: 443
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 20 - xiaohe
-  type: vless
-  server: gm.omgcloud.ru
-  port: 443
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 21 - xiaohe
-  type: vless
-  server: nld.milas.click
-  port: 443
-  uuid: 94b69e7e-db78-4294-bc32-1b5e9df5c5ac
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  servername: nld.milas.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 22 - xiaohe
-  type: vless
-  server: 31.59.159.22
-  port: 443
-  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
   udp: true
   tls: true
   skip-cert-verify: true
@@ -281,9 +221,37 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 23 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 19 - xiaohe
   type: vless
-  server: 31.59.159.21
+  server: 31.59.159.25
+  port: 443
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 20 - xiaohe
+  type: vless
+  server: 31.59.159.25
+  port: 443
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 21 - xiaohe
+  type: vless
+  server: 31.59.159.31
   port: 443
   uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
   udp: true
@@ -295,9 +263,37 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 22 - xiaohe
+  type: vless
+  server: 31.59.159.24
+  port: 443
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 23 - xiaohe
+  type: vless
+  server: 31.59.159.22
+  port: 443
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 24 - xiaohe
   type: vless
-  server: 31.59.159.27
+  server: 31.59.159.23
   port: 443
   uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
   udp: true
@@ -321,9 +317,149 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇦🇪 阿联酋 (UAE) 26 - xiaohe
+  type: vless
+  server: 31.59.159.21
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 27 - xiaohe
+  type: vless
+  server: 31.59.159.27
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 28 - xiaohe
+  type: vless
+  server: 31.59.159.31
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 29 - xiaohe
+  type: vless
+  server: 31.59.159.21
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 30 - xiaohe
+  type: vless
+  server: 31.59.159.22
+  port: 443
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 31 - xiaohe
+  type: vless
+  server: 31.59.159.25
+  port: 443
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 32 - xiaohe
+  type: vless
+  server: 31.59.159.27
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 33 - xiaohe
+  type: vless
+  server: plk.milas.click
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+  type: vless
+  server: plk.milas.click
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 35 - xiaohe
+  type: vless
+  server: plk.milas.click
+  port: 443
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 36 - xiaohe
   type: vless
   server: plk.milas.click
   port: 443
@@ -337,53 +473,7 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 27 - xiaohe
-  type: hysteria2
-  server: dc1.evilnet.lat
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  skip-cert-verify: true
-- name: 🇦🇪 阿联酋 (UAE) 28 - xiaohe
-  type: vless
-  server: gm.omgcloud.ru
-  port: 443
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 29 - xiaohe
-  type: vless
-  server: gm.omgcloud.ru
-  port: 443
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 30 - xiaohe
-  type: vless
-  server: gm.omgcloud.ru
-  port: 443
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 31 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 37 - xiaohe
   type: vless
   server: gm.omgcloud.ru
   port: 443
@@ -396,39 +486,125 @@ proxies:
   servername: gm.omgcloud.ru
   client-fingerprint: edge
   flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 32 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 38 - xiaohe
   type: vless
-  server: pl.onlysima.com
+  server: gm.omgcloud.ru
   port: 443
-  uuid: 5bd05714-568b-49de-a279-e5738c08e7e1
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
-  servername: pl.onlysima.com
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 39 - xiaohe
+  type: vless
+  server: gm.omgcloud.ru
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
   client-fingerprint: edge
   flow: xtls-rprx-vision
-- name: 🇦🇪 阿联酋 (UAE) 33 - xiaohe
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 40 - xiaohe
   type: vless
-  server: 31.56.18.99
+  server: gm.omgcloud.ru
   port: 443
-  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
-    short-id: d16188300cd57a53
-  servername: play.cloudconsole.ru
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 41 - xiaohe
+  type: vless
+  server: gm.omgcloud.ru
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 42 - xiaohe
+  type: vless
+  server: gm.omgcloud.ru
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 43 - xiaohe
+  type: vless
+  server: 31.59.197.38
+  port: 443
+  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  type: vless
+  server: gm.omgcloud.ru
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  type: vless
+  server: 31.59.197.17
+  port: 443
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇦🇪 阿联酋 (UAE) 46 - xiaohe
+  type: vless
+  server: 31.59.197.10
+  port: 443
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
@@ -469,6 +645,18 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 32 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 33 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 35 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 36 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 37 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 38 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 39 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 40 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 41 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 42 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 43 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 46 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -508,5 +696,17 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 32 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 33 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 35 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 36 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 37 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 38 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 39 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 40 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 41 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 42 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 43 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 46 - xiaohe
 rules:
 - MATCH,PROXIES
