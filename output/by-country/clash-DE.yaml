@@ -6,119 +6,84 @@ log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - xiaohe
   type: ss
-  server: 151.242.31.162
+  server: 185.176.204.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 02 - xiaohe
   type: ss
-  server: 158.173.140.209
+  server: 151.242.31.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 03 - xiaohe
   type: ss
-  server: 185.176.204.18
+  server: 64.204.147.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 04 - xiaohe
   type: ss
-  server: 15.237.40.53
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  server: 64.204.147.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 05 - xiaohe
   type: ss
-  server: 79.127.141.106
+  server: 64.204.147.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 06 - xiaohe
   type: ss
-  server: 152.233.20.225
+  server: 151.242.31.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 07 - xiaohe
-  type: vless
-  server: 64.204.147.241
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 158.173.140.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 08 - xiaohe
-  type: vless
-  server: 77.239.109.24
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  type: ss
+  server: 152.233.20.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: HSJUGn3x8tOGS-8PsKu8xgmakV988XKhDGXolBmbj1M
-    short-id: 858614add772c0d8
-  servername: nehor730.gangtype.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 09 - xiaohe
-  type: vless
-  server: 43.165.5.26
-  port: 8443
-  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
+  type: ss
+  server: 15.237.40.53
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
-    short-id: 3a6b5256
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 10 - xiaohe
-  type: vless
-  server: 217.217.212.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 80.253.251.2
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 11 - xiaohe
-  type: vless
-  server: 43.165.5.26
-  port: 8443
-  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
+  type: ss
+  server: 79.127.141.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
-    short-id: 3a6b5256
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 12 - xiaohe
   type: vless
-  server: 217.216.242.7
+  server: 151.242.31.178
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -131,15 +96,36 @@ proxies:
   client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 13 - xiaohe
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
+  type: vless
+  server: 151.242.31.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 14 - xiaohe
   type: vless
-  server: 217.217.212.52
+  server: 64.204.147.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 15 - xiaohe
+  type: vless
+  server: 151.242.31.178
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -151,7 +137,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 15 - xiaohe
+- name: 🇩🇪 德国 (Germany) 16 - xiaohe
   type: vless
   server: 217.217.212.52
   port: 52014
@@ -165,23 +151,9 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 16 - xiaohe
-  type: vless
-  server: 217.217.212.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 17 - xiaohe
   type: vless
-  server: 217.217.212.43
+  server: 64.204.147.241
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -191,11 +163,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 18 - xiaohe
   type: vless
-  server: 79.127.141.110
+  server: 217.217.212.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -205,11 +177,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 19 - xiaohe
   type: vless
-  server: 79.127.141.110
+  server: 217.217.212.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -233,37 +205,366 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 21 - xiaohe
   type: vless
-  server: 144.31.157.93
-  port: 8443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  server: 151.242.31.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc
-    short-id: fbcbe39a1765a63d
-  servername: qqq.oxaeprivett.online
-  client-fingerprint: randomized
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 22 - xiaohe
   type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-  servername: cdn.onecloudstream.com
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 (Germany) 23 - xiaohe
+  type: vless
+  server: 178.208.186.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 24 - xiaohe
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 25 - xiaohe
+  type: vless
+  server: 178.208.186.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 26 - xiaohe
+  type: vless
+  server: 172.64.149.65
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🇩🇪 德国 (Germany) 27 - xiaohe
+  type: vless
+  server: 178.208.186.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 28 - xiaohe
+  type: vless
+  server: 43.165.7.185
+  port: 443
+  uuid: 8a3f7f73-1959-46ce-8f04-1b657ea56715
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ
+    short-id: ef93f16f
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 29 - xiaohe
+  type: ss
+  server: 54.194.98.102
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 30 - xiaohe
+  type: vless
+  server: 144.31.63.56
+  port: 8444
+  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
+    short-id: 565fe1
+  servername: anima.ragnarok-it.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 31 - xiaohe
+  type: vless
+  server: 144.31.63.56
+  port: 8444
+  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
+    short-id: 565fe1
+  servername: anima.ragnarok-it.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 32 - xiaohe
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 33 - xiaohe
+  type: vless
+  server: 178.208.178.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 34 - xiaohe
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 35 - xiaohe
+  type: vless
+  server: 217.216.246.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 36 - xiaohe
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 37 - xiaohe
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 38 - xiaohe
+  type: vless
+  server: 178.208.186.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 39 - xiaohe
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 40 - xiaohe
+  type: vless
+  server: 178.208.178.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 41 - xiaohe
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 42 - xiaohe
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 43 - xiaohe
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 44 - xiaohe
+  type: vless
+  server: 217.216.242.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 45 - xiaohe
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 46 - xiaohe
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 47 - xiaohe
   type: vless
   server: 78.47.57.251
   port: 443
@@ -275,78 +576,23 @@ proxies:
     public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
     short-id: a7eaa85e1caf87f3
   servername: www.asus.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 24 - xiaohe
-  type: vless
-  server: 212.80.221.206
-  port: 3939
-  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: d9a2600fdecd7be2
-  servername: ai.android
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 25 - xiaohe
+- name: 🇩🇪 德国 (Germany) 48 - xiaohe
   type: vless
-  server: 177.3.216.57
-  port: 443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 26 - xiaohe
-  type: vless
-  server: leviko-de6323.shopingggg.ir
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 27 - xiaohe
-  type: vless
-  server: 188.40.20.154
-  port: 8080
-  uuid: 30015d0e-c436-427f-81a7-cf00eb383586
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k
-    short-id: 02b5f434b264
-  servername: beta.www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 28 - xiaohe
-  type: vless
-  server: leviko-de6323.shopingggg.ir
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 29 - xiaohe
+- name: 🇩🇪 德国 (Germany) 49 - xiaohe
   type: vless
   server: 91.98.98.152
   port: 443
@@ -360,35 +606,105 @@ proxies:
   servername: www.asus.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 30 - xiaohe
+- name: 🇩🇪 德国 (Germany) 50 - xiaohe
   type: vless
-  server: zibanabz.jonsonvip.ir
-  port: 3939
-  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: d9a2600fdecd7be2
-  servername: ai.android
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 31 - xiaohe
+- name: 🇩🇪 德国 (Germany) 51 - xiaohe
   type: ss
-  server: 79.127.141.119
-  port: 19999
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇩🇪 德国 (Germany) 52 - xiaohe
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 53 - xiaohe
+  type: ss
+  server: 145.79.177.201
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
   udp: true
-- name: 🇩🇪 德国 (Germany) 32 - xiaohe
-  type: ss
-  server: 13.39.158.181
+- name: 🇩🇪 德国 (Germany) 54 - xiaohe
+  type: vless
+  server: 31.77.10.49
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
   udp: true
-- name: 🇩🇪 德国 (Germany) 33 - xiaohe
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
+    short-id: b7f1063a40
+  servername: www.nvidia.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 55 - xiaohe
+  type: vless
+  server: 83.243.86.215
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  servername: durov.sky-vault.top
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 56 - xiaohe
+  type: vless
+  server: 83.243.86.209
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  servername: durov.sky-vault.top
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 57 - xiaohe
+  type: vless
+  server: 151.241.173.174
+  port: 443
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 58 - xiaohe
   type: vless
   server: durov.sky-vault.top
   port: 8443
@@ -402,34 +718,48 @@ proxies:
   servername: durov.sky-vault.top
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 34 - xiaohe
-  type: ss
-  server: 54.247.253.56
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 35 - xiaohe
+- name: 🇩🇪 德国 (Germany) 59 - xiaohe
   type: vless
-  server: 85.202.207.194
-  port: 443
-  uuid: 86a34033-54ba-43d7-9a8a-ca464b3c3d3e
+  server: 43.165.5.26
+  port: 8443
+  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw
-    short-id: d15e50e9d81320bd
-  servername: www.google.com
+    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
+    short-id: 3a6b5256
+  servername: www.microsoft.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 (Germany) 36 - xiaohe
-  type: ss
-  server: 15.237.247.48
+- name: 🇩🇪 德国 (Germany) 60 - xiaohe
+  type: vless
+  server: 45.8.146.172
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
+    short-id: f78bf48629ccc913
+  servername: www.logitech.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 (Germany) 61 - xiaohe
+  type: vless
+  server: 217.217.212.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
@@ -471,6 +801,31 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 34 - xiaohe
   - 🇩🇪 德国 (Germany) 35 - xiaohe
   - 🇩🇪 德国 (Germany) 36 - xiaohe
+  - 🇩🇪 德国 (Germany) 37 - xiaohe
+  - 🇩🇪 德国 (Germany) 38 - xiaohe
+  - 🇩🇪 德国 (Germany) 39 - xiaohe
+  - 🇩🇪 德国 (Germany) 40 - xiaohe
+  - 🇩🇪 德国 (Germany) 41 - xiaohe
+  - 🇩🇪 德国 (Germany) 42 - xiaohe
+  - 🇩🇪 德国 (Germany) 43 - xiaohe
+  - 🇩🇪 德国 (Germany) 44 - xiaohe
+  - 🇩🇪 德国 (Germany) 45 - xiaohe
+  - 🇩🇪 德国 (Germany) 46 - xiaohe
+  - 🇩🇪 德国 (Germany) 47 - xiaohe
+  - 🇩🇪 德国 (Germany) 48 - xiaohe
+  - 🇩🇪 德国 (Germany) 49 - xiaohe
+  - 🇩🇪 德国 (Germany) 50 - xiaohe
+  - 🇩🇪 德国 (Germany) 51 - xiaohe
+  - 🇩🇪 德国 (Germany) 52 - xiaohe
+  - 🇩🇪 德国 (Germany) 53 - xiaohe
+  - 🇩🇪 德国 (Germany) 54 - xiaohe
+  - 🇩🇪 德国 (Germany) 55 - xiaohe
+  - 🇩🇪 德国 (Germany) 56 - xiaohe
+  - 🇩🇪 德国 (Germany) 57 - xiaohe
+  - 🇩🇪 德国 (Germany) 58 - xiaohe
+  - 🇩🇪 德国 (Germany) 59 - xiaohe
+  - 🇩🇪 德国 (Germany) 60 - xiaohe
+  - 🇩🇪 德国 (Germany) 61 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -512,5 +867,30 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 34 - xiaohe
   - 🇩🇪 德国 (Germany) 35 - xiaohe
   - 🇩🇪 德国 (Germany) 36 - xiaohe
+  - 🇩🇪 德国 (Germany) 37 - xiaohe
+  - 🇩🇪 德国 (Germany) 38 - xiaohe
+  - 🇩🇪 德国 (Germany) 39 - xiaohe
+  - 🇩🇪 德国 (Germany) 40 - xiaohe
+  - 🇩🇪 德国 (Germany) 41 - xiaohe
+  - 🇩🇪 德国 (Germany) 42 - xiaohe
+  - 🇩🇪 德国 (Germany) 43 - xiaohe
+  - 🇩🇪 德国 (Germany) 44 - xiaohe
+  - 🇩🇪 德国 (Germany) 45 - xiaohe
+  - 🇩🇪 德国 (Germany) 46 - xiaohe
+  - 🇩🇪 德国 (Germany) 47 - xiaohe
+  - 🇩🇪 德国 (Germany) 48 - xiaohe
+  - 🇩🇪 德国 (Germany) 49 - xiaohe
+  - 🇩🇪 德国 (Germany) 50 - xiaohe
+  - 🇩🇪 德国 (Germany) 51 - xiaohe
+  - 🇩🇪 德国 (Germany) 52 - xiaohe
+  - 🇩🇪 德国 (Germany) 53 - xiaohe
+  - 🇩🇪 德国 (Germany) 54 - xiaohe
+  - 🇩🇪 德国 (Germany) 55 - xiaohe
+  - 🇩🇪 德国 (Germany) 56 - xiaohe
+  - 🇩🇪 德国 (Germany) 57 - xiaohe
+  - 🇩🇪 德国 (Germany) 58 - xiaohe
+  - 🇩🇪 德国 (Germany) 59 - xiaohe
+  - 🇩🇪 德国 (Germany) 60 - xiaohe
+  - 🇩🇪 德国 (Germany) 61 - xiaohe
 rules:
 - MATCH,PROXIES
