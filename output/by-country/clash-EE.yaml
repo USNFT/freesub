@@ -18,17 +18,33 @@ proxies:
   servername: cdn.onecloudstream.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  type: vless
+  server: 144.31.172.189
+  port: 2053
+  uuid: 7f63117a-68e3-4b99-b027-b22d8dc06324
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: hT_ZPTzdPkeJtPJydFDiU8eJzoZR1whDs58lfm5o2Ak
+    short-id: ee4da0fb730a7652
+  servername: max.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 rules:
 - MATCH,PROXIES
