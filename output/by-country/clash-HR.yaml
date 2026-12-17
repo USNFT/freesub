@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇭🇷 HR 02 - xiaohe
-  type: ss
-  server: leviko-hr8386.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 03 - xiaohe
   type: vless
   server: 82.47.142.7
   port: 52014
@@ -32,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 🇭🇷 HR 04 - xiaohe
+- name: 🇭🇷 HR 03 - xiaohe
   type: vless
   server: 82.47.142.7
   port: 52014
@@ -54,7 +47,6 @@ proxy-groups:
   - 🇭🇷 HR 01 - xiaohe
   - 🇭🇷 HR 02 - xiaohe
   - 🇭🇷 HR 03 - xiaohe
-  - 🇭🇷 HR 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,6 +55,5 @@ proxy-groups:
   - 🇭🇷 HR 01 - xiaohe
   - 🇭🇷 HR 02 - xiaohe
   - 🇭🇷 HR 03 - xiaohe
-  - 🇭🇷 HR 04 - xiaohe
 rules:
 - MATCH,PROXIES
