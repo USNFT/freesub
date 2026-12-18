@@ -13,17 +13,18 @@ proxies:
   udp: true
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   type: vless
-  server: 81.90.17.116
-  port: 777
-  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
+  server: 82.24.154.10
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
-    short-id: 8a0cce76
-  servername: it.nvidia.com
-  client-fingerprint: chrome
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXIES
   type: select
