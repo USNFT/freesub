@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   type: vless
-  server: 66.132.239.9
-  port: 1443
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
-  type: vless
   server: 179.254.94.184
   port: 443
   uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
@@ -30,6 +16,20 @@ proxies:
     public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
     short-id: e6052385636f0700
   servername: www.bing.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
+  type: vless
+  server: 66.132.239.9
+  port: 1443
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
 proxy-groups:
