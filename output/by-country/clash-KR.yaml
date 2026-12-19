@@ -12,19 +12,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaohe
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: hysteria2
+  server: 152.69.231.175
+  port: 50160
+  password: 1beb216e3f60aea9555dae60d219a5ca
   udp: true
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaohe
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: hysteria2
+  server: 152.69.231.175
+  port: 50160
+  password: 1beb216e3f60aea9555dae60d219a5ca
   udp: true
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 04 - xiaohe
   type: vmess
   server: 161.118.136.62
@@ -41,21 +41,20 @@ proxies:
     headers:
       Host: 161.118.136.62
 - name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  server: 132.226.226.189
+  port: 50160
+  password: 1671a252e2a97dc2bda4e515475931da
   udp: true
-  tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
 - name: 🇰🇷 韩国 (South Korea) 06 - xiaohe
+  type: hysteria2
+  server: 132.226.226.189
+  port: 50160
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
   type: vmess
   server: 161.118.136.62
   port: 23620
@@ -70,20 +69,21 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
-  type: hysteria2
-  server: 132.226.226.189
-  port: 50160
-  password: 1671a252e2a97dc2bda4e515475931da
-  udp: true
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 08 - xiaohe
-  type: hysteria2
-  server: 132.226.226.189
-  port: 50160
-  password: 1671a252e2a97dc2bda4e515475931da
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
 - name: 🇰🇷 韩国 (South Korea) 09 - xiaohe
   type: hysteria2
   server: 132.226.226.189
@@ -92,6 +92,13 @@ proxies:
   udp: true
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 10 - xiaohe
+  type: hysteria2
+  server: 132.226.226.189
+  port: 50160
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 11 - xiaohe
   type: vless
   server: 203.227.191.97
   port: 443
@@ -105,34 +112,21 @@ proxies:
   servername: www.apple.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇰🇷 韩国 (South Korea) 11 - xiaohe
-  type: hysteria2
-  server: 132.226.226.189
-  port: 50160
-  password: 1671a252e2a97dc2bda4e515475931da
-  udp: true
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 12 - xiaohe
-  type: hysteria2
-  server: 152.69.231.175
-  port: 50160
-  password: 1beb216e3f60aea9555dae60d219a5ca
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 13 - xiaohe
-  type: hysteria2
-  server: 152.69.231.175
-  port: 50160
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  udp: true
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 14 - xiaohe
-  type: hysteria2
-  server: 132.226.226.189
-  port: 50160
-  password: 1671a252e2a97dc2bda4e515475931da
-  udp: true
-  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -150,8 +144,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
   - 🇰🇷 韩国 (South Korea) 12 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 13 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 14 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -169,7 +161,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
   - 🇰🇷 韩国 (South Korea) 12 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 13 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 14 - xiaohe
 rules:
 - MATCH,PROXIES
