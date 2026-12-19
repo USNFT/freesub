@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇱🇹 LT 02 - xiaohe
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇹 LT 03 - xiaohe
   type: vless
   server: 164.37.216.7
   port: 52014
@@ -39,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 LT 01 - xiaohe
   - 🇱🇹 LT 02 - xiaohe
-  - 🇱🇹 LT 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 LT 01 - xiaohe
   - 🇱🇹 LT 02 - xiaohe
-  - 🇱🇹 LT 03 - xiaohe
 rules:
 - MATCH,PROXIES
