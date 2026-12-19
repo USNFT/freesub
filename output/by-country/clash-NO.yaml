@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - xiaohe
   type: vless
-  server: 82.47.148.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 02 - xiaohe
-  type: vless
-  server: 82.47.148.34
+  server: 82.47.148.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -32,9 +18,23 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 03 - xiaohe
+- name: 🇳🇴 挪威 (Norway) 02 - xiaohe
   type: vless
   server: 82.47.148.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇳🇴 挪威 (Norway) 03 - xiaohe
+  type: vless
+  server: 82.47.148.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -58,11 +58,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 05 - xiaohe
   type: vless
-  server: 82.47.148.7
+  server: 82.47.148.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -76,20 +76,6 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 06 - xiaohe
   type: vless
-  server: 82.47.148.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 07 - xiaohe
-  type: vless
   server: 82.47.148.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -102,9 +88,9 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 08 - xiaohe
+- name: 🇳🇴 挪威 (Norway) 07 - xiaohe
   type: vless
-  server: 82.47.148.34
+  server: 82.47.148.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -116,9 +102,23 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 🇳🇴 挪威 (Norway) 08 - xiaohe
+  type: vless
+  server: 82.47.148.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 09 - xiaohe
   type: vless
-  server: 82.47.148.7
+  server: 82.47.148.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -132,7 +132,7 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 10 - xiaohe
   type: vless
-  server: 82.47.148.16
+  server: 82.47.148.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -142,11 +142,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 11 - xiaohe
   type: vless
-  server: 82.47.148.7
+  server: 82.47.148.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -160,7 +160,21 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇳🇴 挪威 (Norway) 12 - xiaohe
   type: vless
-  server: 82.47.148.34
+  server: 82.47.148.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇳🇴 挪威 (Norway) 13 - xiaohe
+  type: vless
+  server: 82.47.148.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -172,7 +186,21 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 13 - xiaohe
+- name: 🇳🇴 挪威 (Norway) 14 - xiaohe
+  type: vless
+  server: 82.47.148.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇳🇴 挪威 (Norway) 15 - xiaohe
   type: vless
   server: 82.47.148.16
   port: 52014
@@ -186,7 +214,21 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 14 - xiaohe
+- name: 🇳🇴 挪威 (Norway) 16 - xiaohe
+  type: vless
+  server: 82.47.148.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇳🇴 挪威 (Norway) 17 - xiaohe
   type: vless
   server: 82.47.148.25
   port: 52014
@@ -200,13 +242,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   flow: xtls-rprx-vision
-- name: 🇳🇴 挪威 (Norway) 15 - xiaohe
-  type: ss
-  server: 82.40.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -227,6 +262,8 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 13 - xiaohe
   - 🇳🇴 挪威 (Norway) 14 - xiaohe
   - 🇳🇴 挪威 (Norway) 15 - xiaohe
+  - 🇳🇴 挪威 (Norway) 16 - xiaohe
+  - 🇳🇴 挪威 (Norway) 17 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -247,5 +284,7 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 13 - xiaohe
   - 🇳🇴 挪威 (Norway) 14 - xiaohe
   - 🇳🇴 挪威 (Norway) 15 - xiaohe
+  - 🇳🇴 挪威 (Norway) 16 - xiaohe
+  - 🇳🇴 挪威 (Norway) 17 - xiaohe
 rules:
 - MATCH,PROXIES
