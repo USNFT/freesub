@@ -44,7 +44,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
   type: vless
@@ -72,29 +72,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
-  type: ss
-  server: 20.238.51.151
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: YR8C5nVB4BGgE9RC
-  udp: true
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
-  type: ss
-  server: 20.238.51.151
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: YR8C5nVB4BGgE9RC
-  udp: true
-- name: 🇮🇪 爱尔兰 (Ireland) 08 - xiaohe
-  type: ss
-  server: 20.238.51.151
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: YR8C5nVB4BGgE9RC
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,9 +84,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,8 +94,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 08 - xiaohe
 rules:
 - MATCH,PROXIES
