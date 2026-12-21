@@ -6,21 +6,28 @@ log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - xiaohe
   type: ss
-  server: 89.40.166.18
+  server: 89.40.166.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 02 - xiaohe
   type: ss
-  server: 89.40.166.9
+  server: 89.40.166.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 03 - xiaohe
+  type: ss
+  server: 149.22.83.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇷 AR 04 - xiaohe
   type: vless
-  server: 89.40.166.16
+  server: 89.40.166.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -32,9 +39,9 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 🇦🇷 AR 04 - xiaohe
+- name: 🇦🇷 AR 05 - xiaohe
   type: vless
-  server: 89.40.166.7
+  server: 89.40.166.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -55,6 +62,7 @@ proxy-groups:
   - 🇦🇷 AR 02 - xiaohe
   - 🇦🇷 AR 03 - xiaohe
   - 🇦🇷 AR 04 - xiaohe
+  - 🇦🇷 AR 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +72,6 @@ proxy-groups:
   - 🇦🇷 AR 02 - xiaohe
   - 🇦🇷 AR 03 - xiaohe
   - 🇦🇷 AR 04 - xiaohe
+  - 🇦🇷 AR 05 - xiaohe
 rules:
 - MATCH,PROXIES
