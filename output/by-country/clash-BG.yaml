@@ -4,18 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - xiaohe
+- name: 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
   type: vless
-  server: 185.113.10.135
-  port: 443
-  uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae
+  server: 195.123.227.30
+  port: 4443
+  uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
-    short-id: '58'
-  servername: youtubekids.com
+    public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
+    short-id: c12684306c7cd4ec
+  servername: www.chatgpt.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 proxy-groups:
@@ -23,12 +23,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
 rules:
 - MATCH,PROXIES
