@@ -6,9 +6,9 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - xiaohe
   type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
   udp: true
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 02 - xiaohe
@@ -20,16 +20,16 @@ proxies:
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 03 - xiaohe
   type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
   udp: true
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 04 - xiaohe
   type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
   udp: true
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 05 - xiaohe
@@ -46,34 +46,6 @@ proxies:
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   udp: true
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 07 - xiaohe
-  type: hysteria2
-  server: 185.184.223.135
-  port: 443
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  udp: true
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 08 - xiaohe
-  type: hysteria2
-  server: 185.184.223.135
-  port: 443
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  udp: true
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 09 - xiaohe
-  type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  udp: true
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 10 - xiaohe
-  type: hysteria2
-  server: 8.209.247.109
-  port: 443
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  udp: true
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,10 +57,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 04 - xiaohe
   - 🇯🇵 日本 (Japan) 05 - xiaohe
   - 🇯🇵 日本 (Japan) 06 - xiaohe
-  - 🇯🇵 日本 (Japan) 07 - xiaohe
-  - 🇯🇵 日本 (Japan) 08 - xiaohe
-  - 🇯🇵 日本 (Japan) 09 - xiaohe
-  - 🇯🇵 日本 (Japan) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -100,9 +68,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 04 - xiaohe
   - 🇯🇵 日本 (Japan) 05 - xiaohe
   - 🇯🇵 日本 (Japan) 06 - xiaohe
-  - 🇯🇵 日本 (Japan) 07 - xiaohe
-  - 🇯🇵 日本 (Japan) 08 - xiaohe
-  - 🇯🇵 日本 (Japan) 09 - xiaohe
-  - 🇯🇵 日本 (Japan) 10 - xiaohe
 rules:
 - MATCH,PROXIES
