@@ -20,26 +20,12 @@ proxies:
   skip-cert-verify: true
 - name: 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
   type: hysteria2
-  server: 130.78.30.86
-  port: 8445
-  password: fuONZkOyTqFgecj0pfrlpP12
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
   udp: true
   skip-cert-verify: true
 - name: 🇳🇱 荷兰 (Netherlands) 04 - xiaohe
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  udp: true
-  skip-cert-verify: true
-- name: 🇳🇱 荷兰 (Netherlands) 05 - xiaohe
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  udp: true
-  skip-cert-verify: true
-- name: 🇳🇱 荷兰 (Netherlands) 06 - xiaohe
   type: hysteria2
   server: 91.211.27.231
   port: 42848
@@ -55,8 +41,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 02 - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 04 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 05 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,7 +50,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 02 - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 04 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 05 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 06 - xiaohe
 rules:
 - MATCH,PROXIES
