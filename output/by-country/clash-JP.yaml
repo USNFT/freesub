@@ -11,26 +11,17 @@ proxies:
   password: 9df5fd4683520f3ca1b87bf140efd3e3
   udp: true
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 02 - xiaohe
-  type: hysteria2
-  server: hy2.kipfel.dev
-  port: 33000
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  udp: true
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 - xiaohe
-  - 🇯🇵 日本 (Japan) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇯🇵 日本 (Japan) 01 - xiaohe
-  - 🇯🇵 日本 (Japan) 02 - xiaohe
 rules:
 - MATCH,PROXIES
