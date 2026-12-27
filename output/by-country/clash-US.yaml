@@ -13,37 +13,37 @@ proxies:
   skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 02 - xiaohe
   type: hysteria2
-  server: 51.81.87.73
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  udp: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 03 - xiaohe
-  type: hysteria2
   server: 3.16.50.88
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 04 - xiaohe
+- name: 🇺🇸 美国 (United States) 03 - xiaohe
   type: hysteria2
   server: 129.153.220.80
   port: 443
   password: a1af96a453698e684a4837a5112cb1b2
   udp: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 05 - xiaohe
+- name: 🇺🇸 美国 (United States) 04 - xiaohe
   type: hysteria2
-  server: 23.82.99.162
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
+  server: 16.216.65.131
+  port: 8443
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
   udp: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 06 - xiaohe
+- name: 🇺🇸 美国 (United States) 05 - xiaohe
   type: hysteria2
   server: 50.7.38.243
   port: 443
   password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 06 - xiaohe
+  type: hysteria2
+  server: 23.82.99.162
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
   udp: true
   skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 07 - xiaohe
@@ -55,16 +55,16 @@ proxies:
   skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 08 - xiaohe
   type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
+  server: 198.247.124.187
+  port: 23456
+  password: dongtaiwang.com
   udp: true
   skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 09 - xiaohe
   type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
   udp: true
   skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 10 - xiaohe
@@ -165,6 +165,34 @@ proxies:
   password: oracle_hy2_pass_2026
   udp: true
   skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 24 - xiaohe
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 25 - xiaohe
+  type: hysteria2
+  server: 192.253.229.199
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 26 - xiaohe
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 27 - xiaohe
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  udp: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -193,6 +221,10 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 21 - xiaohe
   - 🇺🇸 美国 (United States) 22 - xiaohe
   - 🇺🇸 美国 (United States) 23 - xiaohe
+  - 🇺🇸 美国 (United States) 24 - xiaohe
+  - 🇺🇸 美国 (United States) 25 - xiaohe
+  - 🇺🇸 美国 (United States) 26 - xiaohe
+  - 🇺🇸 美国 (United States) 27 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -221,5 +253,9 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 21 - xiaohe
   - 🇺🇸 美国 (United States) 22 - xiaohe
   - 🇺🇸 美国 (United States) 23 - xiaohe
+  - 🇺🇸 美国 (United States) 24 - xiaohe
+  - 🇺🇸 美国 (United States) 25 - xiaohe
+  - 🇺🇸 美国 (United States) 26 - xiaohe
+  - 🇺🇸 美国 (United States) 27 - xiaohe
 rules:
 - MATCH,PROXIES

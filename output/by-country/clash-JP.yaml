@@ -6,9 +6,9 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - xiaohe
   type: hysteria2
-  server: 8.211.175.236
-  port: 8443
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
   udp: true
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 02 - xiaohe
@@ -19,6 +19,20 @@ proxies:
   udp: true
   skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 03 - xiaohe
+  type: hysteria2
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  udp: true
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 04 - xiaohe
+  type: hysteria2
+  server: 185.184.223.135
+  port: 443
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  udp: true
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 05 - xiaohe
   type: hysteria2
   server: 8.209.247.109
   port: 443
@@ -33,6 +47,8 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 - xiaohe
   - 🇯🇵 日本 (Japan) 02 - xiaohe
   - 🇯🇵 日本 (Japan) 03 - xiaohe
+  - 🇯🇵 日本 (Japan) 04 - xiaohe
+  - 🇯🇵 日本 (Japan) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,5 +57,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 - xiaohe
   - 🇯🇵 日本 (Japan) 02 - xiaohe
   - 🇯🇵 日本 (Japan) 03 - xiaohe
+  - 🇯🇵 日本 (Japan) 04 - xiaohe
+  - 🇯🇵 日本 (Japan) 05 - xiaohe
 rules:
 - MATCH,PROXIES
