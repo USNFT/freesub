@@ -1,0 +1,57 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  type: ss
+  server: 188.130.154.46
+  port: 7341
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+  udp: true
+- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  type: vless
+  server: 82.41.188.108
+  port: 443
+  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
+    short-id: 2c7761afdc8e0830
+  servername: 302fe5g.lv2.velvetoak.icu
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  type: vless
+  server: 302fe5g.lv2.velvetoak.icu
+  port: 443
+  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
+    short-id: 2c7761afdc8e0830
+  servername: 302fe5g.lv2.velvetoak.icu
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+rules:
+- MATCH,PROXIES
