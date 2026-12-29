@@ -11,17 +11,26 @@ proxies:
   password: f50c6965-df53-46fb-8015-bb7633af6835
   udp: true
   skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 02 - xiaohe
+  type: hysteria2
+  server: 45.92.160.85
+  port: 8443
+  password: 1Bao3iudBk7TXRea
+  udp: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 - xiaohe
+  - 🇩🇪 德国 (Germany) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01 - xiaohe
+  - 🇩🇪 德国 (Germany) 02 - xiaohe
 rules:
 - MATCH,PROXIES
