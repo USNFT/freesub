@@ -1,0 +1,42 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇿 捷克 (Czechia) 01 - xiaohe
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 捷克 (Czechia) 02 - xiaohe
+  type: vless
+  server: sinavm1.soft10.ir
+  port: 8080
+  uuid: eed79a9a-2f09-4f93-ae15-2d01dc172723
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2WoK-yA-O5rsz6Veq4qKuhxvQsLYLj4EcwDqRB0i3Co
+    short-id: a0acc1a603fa6d
+  servername: www.sony-mea.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇿 捷克 (Czechia) 01 - xiaohe
+  - 🇨🇿 捷克 (Czechia) 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇿 捷克 (Czechia) 01 - xiaohe
+  - 🇨🇿 捷克 (Czechia) 02 - xiaohe
+rules:
+- MATCH,PROXIES

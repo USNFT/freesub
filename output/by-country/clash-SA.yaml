@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇸🇦 SA 01 - xiaohe
+  type: vless
+  server: 130.94.57.31
+  port: 443
+  uuid: 418e46e0-288d-46d2-9d81-fcc8474ab52c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc
+    short-id: e268aaad66c7383e
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇸🇦 SA 02 - xiaohe
+  type: vless
+  server: 130.94.120.81
+  port: 443
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
+    short-id: bab903504066c4ca
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇸🇦 SA 01 - xiaohe
+  - 🇸🇦 SA 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇦 SA 01 - xiaohe
+  - 🇸🇦 SA 02 - xiaohe
+rules:
+- MATCH,PROXIES
