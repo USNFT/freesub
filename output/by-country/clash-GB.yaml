@@ -4,11 +4,11 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 01 - xiaohe
   type: hysteria2
-  server: 140.238.213.114
-  port: 50160
-  password: 84a506ca5aca505696a454d828420b3f
+  server: 23.81.37.216
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
   udp: true
   skip-cert-verify: true
 proxy-groups:
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 (Switzerland) 01 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 01 - xiaohe
 rules:
 - MATCH,PROXIES

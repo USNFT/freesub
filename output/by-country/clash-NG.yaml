@@ -11,17 +11,26 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   udp: true
   skip-cert-verify: true
+- name: 🇳🇬 NG 02 - xiaohe
+  type: hysteria2
+  server: 103.97.91.17
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  udp: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇳🇬 NG 01 - xiaohe
+  - 🇳🇬 NG 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇳🇬 NG 01 - xiaohe
+  - 🇳🇬 NG 02 - xiaohe
 rules:
 - MATCH,PROXIES
